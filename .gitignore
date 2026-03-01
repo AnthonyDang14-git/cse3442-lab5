@@ -1,0 +1,22 @@
+# Build folders
+Debug/
+Release/
+
+# CCS metadata
+.metadata/
+.settings/
+
+# Build output files
+*.obj
+*.out
+*.map
+*.d
+*.log
+
+# Temporary files
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
